@@ -1,0 +1,113 @@
+[0m02:10:46.105297 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x107f36900>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x120c1b750>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x123127ed0>]}
+
+
+============================== 02:10:46.108061 | de8da097-fb86-4905-b3b2-6cf538fd1815 ==============================
+[0m02:10:46.108061 [info ] [MainThread]: Running with dbt=1.11.4
+[0m02:10:46.108295 [debug] [MainThread]: running dbt with arguments {'write_json': 'True', 'use_colors': 'True', 'use_experimental_parser': 'False', 'log_path': 'logs', 'cache_selected_only': 'False', 'introspect': 'True', 'fail_fast': 'False', 'log_cache_events': 'False', 'target_path': 'None', 'partial_parse': 'True', 'debug': 'False', 'static_parser': 'True', 'invocation_command': 'dbt init', 'no_print': 'None', 'warn_error': 'None', 'send_anonymous_usage_stats': 'True', 'empty': 'None', 'version_check': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'log_format': 'default', 'printer_width': '80', 'quiet': 'False', 'profiles_dir': '/Users/ranjitgrewal/.dbt', 'indirect_selection': 'eager'}
+[0m02:10:46.115834 [info ] [MainThread]: Creating dbt configuration folder at /Users/ranjitgrewal/.dbt
+[0m02:10:46.116452 [error] [MainThread]: Encountered an error:
+'NoneType' object is not subscriptable
+[0m02:10:46.117863 [error] [MainThread]: Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/dbt/cli/requires.py", line 182, in wrapper
+    result, success = func(*args, **kwargs)
+                      ~~~~^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/dbt/cli/requires.py", line 128, in wrapper
+    return func(*args, **kwargs)
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/dbt/cli/main.py", line 483, in init
+    results = task.run()
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/dbt/task/init.py", line 319, in run
+    profile_name = self.get_profile_name_from_current_project()
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/dbt/task/init.py", line 140, in get_profile_name_from_current_project
+    return dbt_project["profile"]
+           ~~~~~~~~~~~^^^^^^^^^^^
+TypeError: 'NoneType' object is not subscriptable
+
+[0m02:10:46.150363 [debug] [MainThread]: Resource report: {"command_name": "init", "command_success": false, "command_wall_clock_time": 0.07607475, "process_in_blocks": "0", "process_kernel_time": 0.097872, "process_mem_max_rss": "126451712", "process_out_blocks": "0", "process_user_time": 0.836548}
+[0m02:10:46.150646 [debug] [MainThread]: Command `dbt init` failed at 02:10:46.150600 after 0.08 seconds
+[0m02:10:46.150800 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1231e4510>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1231ead50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x121525e10>]}
+[0m02:10:46.150941 [debug] [MainThread]: Flushing usage events
+[0m02:10:47.250649 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m02:11:58.558447 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x106042900>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x106d1f750>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x107f23ed0>]}
+
+
+============================== 02:11:58.560856 | 20399f4f-ae60-48b9-8477-f524752bf650 ==============================
+[0m02:11:58.560856 [info ] [MainThread]: Running with dbt=1.11.4
+[0m02:11:58.561117 [debug] [MainThread]: running dbt with arguments {'introspect': 'True', 'use_experimental_parser': 'False', 'indirect_selection': 'eager', 'static_parser': 'True', 'send_anonymous_usage_stats': 'True', 'log_cache_events': 'False', 'debug': 'False', 'cache_selected_only': 'False', 'partial_parse': 'True', 'printer_width': '80', 'version_check': 'True', 'write_json': 'True', 'profiles_dir': '/Users/ranjitgrewal/.dbt', 'no_print': 'None', 'warn_error': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'use_colors': 'True', 'fail_fast': 'False', 'log_path': '/Users/ranjitgrewal/Documents/Learning/Opvia_Assessment/dbt_project/logs', 'log_format': 'default', 'empty': 'None', 'invocation_command': 'dbt init', 'quiet': 'False'}
+[0m02:11:58.571313 [error] [MainThread]: Encountered an error:
+'profile'
+[0m02:11:58.572758 [error] [MainThread]: Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/dbt/cli/requires.py", line 182, in wrapper
+    result, success = func(*args, **kwargs)
+                      ~~~~^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/dbt/cli/requires.py", line 128, in wrapper
+    return func(*args, **kwargs)
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/dbt/cli/main.py", line 483, in init
+    results = task.run()
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/dbt/task/init.py", line 319, in run
+    profile_name = self.get_profile_name_from_current_project()
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/dbt/task/init.py", line 140, in get_profile_name_from_current_project
+    return dbt_project["profile"]
+           ~~~~~~~~~~~^^^^^^^^^^^
+KeyError: 'profile'
+
+[0m02:11:58.574087 [debug] [MainThread]: Resource report: {"command_name": "init", "command_success": false, "command_wall_clock_time": 0.044146292, "process_in_blocks": "0", "process_kernel_time": 0.095657, "process_mem_max_rss": "125698048", "process_out_blocks": "0", "process_user_time": 0.8265}
+[0m02:11:58.574265 [debug] [MainThread]: Command `dbt init` failed at 02:11:58.574229 after 0.04 seconds
+[0m02:11:58.574390 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x107fe8510>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x107fef0b0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x107d25e10>]}
+[0m02:11:58.574517 [debug] [MainThread]: Flushing usage events
+[0m02:11:59.608671 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m02:14:02.199873 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x108c32900>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x109ae3750>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10a1f3ed0>]}
+
+
+============================== 02:14:02.202259 | 4da3cf9c-565e-48bf-b97b-a7cb0aa53044 ==============================
+[0m02:14:02.202259 [info ] [MainThread]: Running with dbt=1.11.4
+[0m02:14:02.202514 [debug] [MainThread]: running dbt with arguments {'use_colors': 'True', 'partial_parse': 'True', 'indirect_selection': 'eager', 'version_check': 'True', 'log_cache_events': 'False', 'write_json': 'True', 'empty': 'None', 'log_path': '/Users/ranjitgrewal/Documents/Learning/Opvia_Assessment/dbt_project/logs', 'invocation_command': 'dbt debug --config-dir', 'send_anonymous_usage_stats': 'True', 'no_print': 'None', 'profiles_dir': '/Users/ranjitgrewal/.dbt', 'log_format': 'default', 'quiet': 'False', 'static_parser': 'True', 'printer_width': '80', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'debug': 'False', 'cache_selected_only': 'False', 'introspect': 'True', 'use_experimental_parser': 'False', 'fail_fast': 'False', 'warn_error': 'None'}
+[0m02:14:02.212800 [info ] [MainThread]: To view your profiles.yml file, run:
+
+open /Users/ranjitgrewal/.dbt
+[0m02:14:02.214346 [debug] [MainThread]: Resource report: {"command_name": "debug", "command_success": true, "command_wall_clock_time": 0.04243225, "process_in_blocks": "0", "process_kernel_time": 0.089042, "process_mem_max_rss": "126156800", "process_out_blocks": "0", "process_user_time": 0.836122}
+[0m02:14:02.214531 [debug] [MainThread]: Command `dbt debug` succeeded at 02:14:02.214491 after 0.04 seconds
+[0m02:14:02.214662 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10a1375c0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10a22ab10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10a0ed590>]}
+[0m02:14:02.214782 [debug] [MainThread]: Flushing usage events
+[0m02:14:03.208252 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m18:02:22.773283 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x105262900>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10611b750>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x106823ed0>]}
+
+
+============================== 18:02:22.775609 | 30dae1ce-50a9-4509-b09d-6ffd8e3a4167 ==============================
+[0m18:02:22.775609 [info ] [MainThread]: Running with dbt=1.11.4
+[0m18:02:22.775859 [debug] [MainThread]: running dbt with arguments {'fail_fast': 'False', 'no_print': 'None', 'use_experimental_parser': 'False', 'static_parser': 'True', 'use_colors': 'True', 'indirect_selection': 'eager', 'partial_parse': 'True', 'cache_selected_only': 'False', 'write_json': 'True', 'send_anonymous_usage_stats': 'True', 'log_path': '/Users/ranjitgrewal/Documents/Learning/Opvia_Assessment/dbt_project/logs', 'profiles_dir': '/Users/ranjitgrewal/.dbt', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'quiet': 'False', 'version_check': 'True', 'log_cache_events': 'False', 'warn_error': 'None', 'introspect': 'True', 'empty': 'None', 'target_path': 'None', 'printer_width': '80', 'invocation_command': 'dbt debug --config-dir', 'log_format': 'default', 'debug': 'False'}
+[0m18:02:22.783944 [info ] [MainThread]: To view your profiles.yml file, run:
+
+open /Users/ranjitgrewal/.dbt
+[0m18:02:22.805293 [debug] [MainThread]: Resource report: {"command_name": "debug", "command_success": true, "command_wall_clock_time": 0.059680127, "process_in_blocks": "0", "process_kernel_time": 0.113154, "process_mem_max_rss": "126287872", "process_out_blocks": "0", "process_user_time": 0.886229}
+[0m18:02:22.805580 [debug] [MainThread]: Command `dbt debug` succeeded at 18:02:22.805533 after 0.06 seconds
+[0m18:02:22.805732 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10676f5c0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10685eb10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x106721590>]}
+[0m18:02:22.805871 [debug] [MainThread]: Flushing usage events
+[0m18:02:24.039230 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m18:02:30.924948 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x106cee900>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x107ba7750>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1082afed0>]}
+
+
+============================== 18:02:30.927299 | 3d017870-bd69-4573-85d6-6e506f36ada6 ==============================
+[0m18:02:30.927299 [info ] [MainThread]: Running with dbt=1.11.4
+[0m18:02:30.927567 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'partial_parse': 'True', 'write_json': 'True', 'debug': 'False', 'invocation_command': 'dbt init', 'log_format': 'default', 'warn_error': 'None', 'log_path': '/Users/ranjitgrewal/Documents/Learning/Opvia_Assessment/dbt_project/logs', 'profiles_dir': '/Users/ranjitgrewal/.dbt', 'cache_selected_only': 'False', 'indirect_selection': 'eager', 'use_colors': 'True', 'introspect': 'True', 'send_anonymous_usage_stats': 'True', 'empty': 'None', 'fail_fast': 'False', 'printer_width': '80', 'quiet': 'False', 'log_cache_events': 'False', 'use_experimental_parser': 'False', 'no_print': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'static_parser': 'True', 'target_path': 'None'}
+[0m18:02:30.935296 [error] [MainThread]: Encountered an error:
+'profile'
+[0m18:02:30.937006 [error] [MainThread]: Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/dbt/cli/requires.py", line 182, in wrapper
+    result, success = func(*args, **kwargs)
+                      ~~~~^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/dbt/cli/requires.py", line 128, in wrapper
+    return func(*args, **kwargs)
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/dbt/cli/main.py", line 483, in init
+    results = task.run()
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/dbt/task/init.py", line 319, in run
+    profile_name = self.get_profile_name_from_current_project()
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/dbt/task/init.py", line 140, in get_profile_name_from_current_project
+    return dbt_project["profile"]
+           ~~~~~~~~~~~^^^^^^^^^^^
+KeyError: 'profile'
+
+[0m18:02:30.937777 [debug] [MainThread]: Resource report: {"command_name": "init", "command_success": false, "command_wall_clock_time": 0.04029, "process_in_blocks": "0", "process_kernel_time": 0.080307, "process_mem_max_rss": "127533056", "process_out_blocks": "0", "process_user_time": 0.845048}
+[0m18:02:30.937990 [debug] [MainThread]: Command `dbt init` failed at 18:02:30.937948 after 0.04 seconds
+[0m18:02:30.938134 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x108370510>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1083770b0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1081ade10>]}
+[0m18:02:30.938263 [debug] [MainThread]: Flushing usage events
+[0m18:02:32.200361 [debug] [MainThread]: An error was encountered while trying to flush usage events

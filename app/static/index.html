@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Marketplace Query</title>
+</head>
+<body>
+
+<select id="category">
+  <option value="">All Categories</option>
+  <option value="construction">Construction</option>
+</select>
+
+<select id="country">
+  <option value="">All Countries</option>
+  <option value="United Arab Emirates">United Arab Emirates</option>
+</select>
+
+<input type="number" id="minPrice" placeholder="Min Price">
+<button onclick="runQuery()">Run Query</button>
+
+<table border="1">
+  <thead>
+    <tr>
+      <th>Product</th>
+      <th>Category</th>
+      <th>Location</th>
+      <th>Price</th>
+      <th>Year</th>
+      <th>Date</th>
+    </tr>
+  </thead>
+  <tbody id="results"></tbody>
+</table>
+
+<script>
+async function runQuery() {
+  console.log("Running query...");
+  const category = document.getElementById("category").value;
+  const country = document.getElementById("country").value;
+  const minPrice = document.getElementById("minPrice").value;
+
+  const params = new URLSearchParams({
+    category,
+    country,
+    min_price: minPrice
+  });
+  if (minPrice === "") {
+    alert("Please enter a valid minimum price.");
+    return; 
+  }
+  if (category === "") {
+    alert("Please select a valid category.");
+    return; 
+  }
+  if (country === "") {
+    alert("Please select a valid country.");
+    return; 
+  }
+  const response = await fetch(`/app/query?${params}`);
+  const result = await response.json();
+
+  const tbody = document.getElementById("results");
+  tbody.innerHTML = "";
+  result.data.forEach(row => {
+    const tr = document.createElement("tr");
+    tr.innerHTML = `
+      <td>${row.product}</td>
+      <td>${row.category}</td>
+      <td>${row.location}</td>
+      <td>${row.price_inr}</td>
+      <td>${row.year}</td>
+      <td>${row.scraped_at}</td>
+    `;
+    tbody.appendChild(tr);
+  });
+}
+</script>
+
+</body>
+</html>
